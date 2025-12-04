@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jovial-tejas-a9d56f180e-srv
+spec:
+  selector:
+    app: jovial-tejas-a9d56f180e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
